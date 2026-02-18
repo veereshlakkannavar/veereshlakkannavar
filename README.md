@@ -1,4 +1,4 @@
-# Hi, I'm [Veeresh Lakkannavar]
+# Hi, I'm Veeresh Lakkannavar
 
 🎓 Computer Science Student  
 💻 Learning DSA & Web Development  
