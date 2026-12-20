@@ -2,5 +2,4 @@
 
 🎓 Computer Science Student  
 
-Just go on doing whatever I feel to do..
-  
+Just keep doing whatever I feel like doing..
